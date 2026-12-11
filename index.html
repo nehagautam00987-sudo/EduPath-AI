@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduPath AI | Learning & Career Guidance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="logo">E</span><span>EduPath <b>AI</b></span></a>
+    <nav><a href="#assessment">Assessment</a><a href="#roadmap">Roadmap</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</span>
+        <h1>Discover your path.<br><span>Build your future.</span></h1>
+        <p>Explore career directions, identify skills to develop, and create a simple learning roadmap based on your interests.</p>
+        <a class="primary-btn" href="#assessment">Create my roadmap <span>→</span></a>
+      </div>
+      <div class="hero-card">
+        <div class="hero-icon">✦</div>
+        <p class="muted">YOUR NEXT STEP</p>
+        <h3>Small steps lead to<br>big opportunities.</h3>
+        <div class="mini-progress"><span></span></div>
+        <small>Learn • Practice • Grow</small>
+      </div>
+    </section>
+
+    <section class="features" id="about">
+      <article><div class="feature-icon purple">◎</div><h3>Know your interests</h3><p>Reflect on what you enjoy learning and doing.</p></article>
+      <article><div class="feature-icon blue">↗</div><h3>Explore career paths</h3><p>See example career directions linked to your interests.</p></article>
+      <article><div class="feature-icon green">✓</div><h3>Track your progress</h3><p>Mark learning tasks as complete as you move forward.</p></article>
+    </section>
+
+    <section class="panel" id="assessment">
+      <div class="section-heading">
+        <span class="eyebrow">PERSONALIZED STARTER</span>
+        <h2>Build your learning roadmap</h2>
+        <p>Fill in the details below to get starter recommendations.</p>
+      </div>
+      <form id="studentForm">
+        <div class="form-grid">
+          <label>Student name<input id="studentName" type="text" placeholder="Enter your name" required maxlength="40"></label>
+          <label>Current study level
+            <select id="studyLevel" required>
+              <option value="">Select your level</option>
+              <option>Class 9–10</option><option>Class 11–12</option>
+              <option>Diploma</option><option>Undergraduate</option><option>Postgraduate</option>
+            </select>
+          </label>
+        </div>
+        <fieldset>
+          <legend>Choose your main interest</legend>
+          <div class="choice-grid">
+            <label class="choice"><input type="radio" name="interest" value="technology" required><span>💻 Technology & Coding</span></label>
+            <label class="choice"><input type="radio" name="interest" value="design"><span>🎨 Design & Creativity</span></label>
+            <label class="choice"><input type="radio" name="interest" value="business"><span>📊 Business & Management</span></label>
+            <label class="choice"><input type="radio" name="interest" value="science"><span>🔬 Science & Research</span></label>
+          </div>
+        </fieldset>
+        <label>Skills you want to improve
+          <select id="skill" required>
+            <option value="">Choose a skill</option>
+            <option>Programming</option><option>Communication</option><option>Problem Solving</option>
+            <option>Creativity</option><option>Data Analysis</option><option>Research</option>
+          </select>
+        </label>
+        <button class="primary-btn" type="submit">Generate my roadmap <span>→</span></button>
+      </form>
+    </section>
+
+    <section class="panel results hidden" id="results" aria-live="polite">
+      <div class="section-heading">
+        <span class="eyebrow">YOUR STARTER PLAN</span>
+        <h2 id="welcomeTitle">Your roadmap</h2>
+        <p id="resultIntro"></p>
+      </div>
+      <div class="recommendation">
+        <span class="muted">SUGGESTED CAREER DIRECTION</span>
+        <h3 id="careerTitle"></h3>
+        <p id="careerDescription"></p>
+        <small class="note">This is an educational suggestion, not a professional career assessment.</small>
+      </div>
+      <h3 class="roadmap-title" id="roadmap">Your learning roadmap</h3>
+      <div id="taskList" class="task-list"></div>
+      <div class="progress-wrap">
+        <div class="progress-label"><b>Roadmap progress</b><span id="progressText">0% complete</span></div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+      </div>
+      <button class="secondary-btn" id="resetBtn" type="button">Create a new roadmap</button>
+    </section>
+  </main>
+
+  <footer><b>EduPath AI</b><span>Learning guidance for everyone · Team TeachNova</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
